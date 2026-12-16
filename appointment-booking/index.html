@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment Booking</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <section class="card form-card">
+      <p class="eyebrow">College clinic</p>
+      <h1>Book an appointment</h1>
+      <p class="intro">Choose a doctor and an available time slot.</p>
+
+      <form id="appointment-form" novalidate>
+        <label for="patient-name">Patient name</label>
+        <input id="patient-name" name="patientName" type="text" maxlength="60" required>
+
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10 digits" required>
+
+        <label for="doctor">Doctor</label>
+        <select id="doctor" name="doctor" required>
+          <option value="">Select a doctor</option>
+          <option value="Dr. Anjali Rao (Cardiology)">Dr. Anjali Rao (Cardiology)</option>
+          <option value="Dr. Vikram Shah (General Medicine)">Dr. Vikram Shah (General Medicine)</option>
+          <option value="Dr. Meera Nair (Dermatology)">Dr. Meera Nair (Dermatology)</option>
+        </select>
+
+        <label for="time-slot">Time slot</label>
+        <select id="time-slot" name="timeSlot" required>
+          <option value="">Select a time slot</option>
+          <option value="15 Dec, 10:00 AM">15 Dec, 10:00 AM</option>
+          <option value="15 Dec, 11:00 AM">15 Dec, 11:00 AM</option>
+          <option value="15 Dec, 02:00 PM">15 Dec, 02:00 PM</option>
+        </select>
+
+        <button class="button" type="submit">Book appointment</button>
+      </form>
+    </section>
+
+    <section class="results" aria-labelledby="results-heading">
+      <h2 id="results-heading">Booking status</h2>
+      <div id="result-list" class="result-list" aria-live="polite">
+        <p class="empty-state">Your booking result will appear here.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
