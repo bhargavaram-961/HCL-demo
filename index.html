@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geetanjali Canteen | New Order</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <p class="eyebrow">Geetanjali canteen</p>
+      <h1>Create an order</h1>
+      <p class="intro">Enter the student name and quantities to prepare a bill.</p>
+
+      <form id="order-form">
+        <label class="field-label" for="student-name">Student name</label>
+        <input id="student-name" name="studentName" type="text" maxlength="60" required>
+
+        <div class="items-heading" aria-hidden="true">
+          <span>Item</span>
+          <span>Price</span>
+          <span>Qty</span>
+        </div>
+
+        <div class="menu-row">
+          <label for="veg-biryani">Veg Biryani</label>
+          <span>₹120</span>
+          <input id="veg-biryani" name="vegBiryani" type="number" min="0" step="1" value="0" inputmode="numeric" aria-label="Veg Biryani quantity">
+        </div>
+        <div class="menu-row">
+          <label for="masala-dosa">Masala Dosa</label>
+          <span>₹60</span>
+          <input id="masala-dosa" name="masalaDosa" type="number" min="0" step="1" value="0" inputmode="numeric" aria-label="Masala Dosa quantity">
+        </div>
+        <div class="menu-row">
+          <label for="tea">Tea</label>
+          <span>₹15</span>
+          <input id="tea" name="tea" type="number" min="0" step="1" value="0" inputmode="numeric" aria-label="Tea quantity">
+        </div>
+
+        <p id="form-message" class="message" role="alert"></p>
+        <button class="button" type="submit">Generate bill</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

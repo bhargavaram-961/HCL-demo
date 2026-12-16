@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f4;
+  color: #242424;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: min(100% - 32px, 520px);
+  margin: 48px auto;
+}
+
+.card {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e3e5e5;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #626969;
+  font-size: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.intro {
+  margin: 8px 0 24px;
+  color: #626969;
+  line-height: 1.5;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 7px;
+  color: #555;
+  font-size: 14px;
+}
+
+input {
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cfd3d3;
+  border-radius: 8px;
+  background: #fff;
+  color: #242424;
+  font: inherit;
+}
+
+#student-name {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+input:focus {
+  outline: 2px solid #b8c5c5;
+  outline-offset: 1px;
+}
+
+.items-heading,
+.menu-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 70px 72px;
+  gap: 12px;
+  align-items: center;
+}
+
+.items-heading {
+  margin-bottom: 8px;
+  color: #626969;
+  font-size: 13px;
+}
+
+.menu-row {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.menu-row input {
+  width: 72px;
+  padding: 8px;
+}
+
+.message {
+  min-height: 20px;
+  margin: 8px 0 12px;
+  color: #a4262c;
+  font-size: 14px;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid #cfd3d3;
+  border-radius: 8px;
+  background: #fff;
+  color: #242424;
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #f6f7f7;
+}
+
+form > .button {
+  width: 100%;
+}
+
+.bill-card h1 {
+  font-size: 22px;
+}
+
+.bill-items {
+  margin: 24px 0 12px;
+}
+
+.bill-row,
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 0;
+  border-bottom: 1px solid #eceeee;
+}
+
+.bill-row {
+  color: #454949;
+}
+
+.summary-row {
+  color: #626969;
+}
+
+.total-row {
+  border-bottom: 0;
+  color: #242424;
+  font-weight: 700;
+}
+
+.saved-message {
+  margin: 20px 0 12px;
+  color: #397348;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions .button {
+  flex: 1;
+}
+
+.button-secondary {
+  background: #f3f4f4;
+}
+
+@media (max-width: 420px) {
+  .page {
+    width: min(100% - 20px, 520px);
+    margin: 20px auto;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .items-heading,
+  .menu-row {
+    grid-template-columns: minmax(0, 1fr) 58px 64px;
+    gap: 8px;
+  }
+
+  .menu-row input {
+    width: 64px;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .page {
+    width: 100%;
+    margin: 0;
+  }
+
+  .card {
+    border: 0;
+    box-shadow: none;
+  }
+
+  .actions,
+  .saved-message {
+    display: none;
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geetanjali Canteen | Bill</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="bill.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="card bill-card">
+      <p class="eyebrow">Geetanjali canteen</p>
+      <h1 id="bill-heading">Your bill</h1>
+      <p id="student-display" class="intro"></p>
+
+      <div id="bill-items" class="bill-items"></div>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="subtotal"></span>
+      </div>
+      <div class="summary-row">
+        <span>GST 5%</span>
+        <span id="gst"></span>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total</span>
+        <span id="total"></span>
+      </div>
+
+      <p id="saved-message" class="saved-message" role="status">✓ Order saved on this device</p>
+      <div class="actions">
+        <a class="button button-secondary" href="index.html">New order</a>
+        <button id="print-button" class="button" type="button">Print bill</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
